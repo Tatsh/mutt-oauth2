@@ -75,6 +75,7 @@ monkeypatch
 muttrc
 myproject
 mypy
+mypyc
 namedtuples
 niquests
 noone
