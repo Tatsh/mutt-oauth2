@@ -1,5 +1,5 @@
 """Registration information for OAuth2 providers."""
-# ruff: file-ignore[hardcoded-password-func-arg]
+# ruff: file-ignore[hardcoded-password-argument]
 from __future__ import annotations
 
 from dataclasses import dataclass
